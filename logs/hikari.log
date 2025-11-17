@@ -1,0 +1,184 @@
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - Class com.mysql.cj.jdbc.Driver found in Thread context class loader TomcatEmbeddedWebappClassLoader
+  context: ROOT
+  delegate: true
+----------> Parent Classloader:
+jdk.internal.loader.ClassLoaders$AppClassLoader@4e0e2f2a
+
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - HikariPool-1 - configuration:
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - allowPoolSuspension.............false
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - autoCommit......................true
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - catalog.........................none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - connectionInitSql...............none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - connectionTestQuery.............none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - connectionTimeout...............30000
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - credentials.....................com.zaxxer.hikari.util.Credentials@39695803
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - dataSource......................none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - dataSourceClassName.............none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - dataSourceJNDI..................none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - dataSourceProperties............{password=<masked>}
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - driverClassName................."com.mysql.cj.jdbc.Driver"
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverride...............none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverrideClassName......none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - healthCheckProperties...........{}
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - healthCheckRegistry.............none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - idleTimeout.....................600000
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - initializationFailTimeout.......1
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - isolateInternalQueries..........false
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - jdbcUrl.........................jdbc:mysql://localhost:3306/edudb8?serverTimezone=UTC
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - keepaliveTime...................120000
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - leakDetectionThreshold..........0
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - maxLifetime.....................1800000
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - maximumPoolSize.................10
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - metricRegistry..................none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - metricsTrackerFactory...........none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - minimumIdle.....................10
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - password........................<masked>
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - poolName........................"HikariPool-1"
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - readOnly........................false
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - registerMbeans..................false
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - scheduledExecutor...............none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - schema..........................none
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - threadFactory...................internal
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - transactionIsolation............default
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - username........................"user8"
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.HikariConfig - validationTimeout...............5000
+2025-11-17 21:24:56 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-17 21:24:56 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (1a41b585-de8d-4e15-bfab-c634d64eda81)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (1a41b585-de8d-4e15-bfab-c634d64eda81)
+2025-11-17 21:24:57 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3340ce58
+2025-11-17 21:24:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=1/10, idle=0/10, active=1, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (d81c2289-4462-47dc-a127-b0307d9289e0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (d81c2289-4462-47dc-a127-b0307d9289e0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@544d8793
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=2/10, idle=2/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (86e1fa15-d685-4b7b-b4b4-55e1320d47c9)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (86e1fa15-d685-4b7b-b4b4-55e1320d47c9)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@346278dc
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=3/10, idle=3/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (c19acc92-09ef-4768-96d4-92cf924675ad)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (c19acc92-09ef-4768-96d4-92cf924675ad)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43ee3ca9
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=4/10, idle=4/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (9caabd17-89da-44c5-a855-016ef932ca46)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (9caabd17-89da-44c5-a855-016ef932ca46)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@302ca00f
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=5/10, idle=5/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (115dff3b-b921-4377-ac0f-0d931eb2f1ff)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (115dff3b-b921-4377-ac0f-0d931eb2f1ff)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@55109cd2
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=6/10, idle=6/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (c4f45f7c-6035-4b59-9b53-10a82e06e50d)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (c4f45f7c-6035-4b59-9b53-10a82e06e50d)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6bd8d123
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=7/10, idle=7/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (32f210c4-d606-46d3-bd7e-dcb4f5286daf)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (32f210c4-d606-46d3-bd7e-dcb4f5286daf)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1281c7a7
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=8/10, idle=8/10, active=0, waiting=0)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (33f09d77-b1c7-4f32-afdc-3bc447ea89b2)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (33f09d77-b1c7-4f32-afdc-3bc447ea89b2)
+2025-11-17 21:24:57 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@87a4baf
+2025-11-17 21:24:58 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=9/10, idle=9/10, active=0, waiting=0)
+2025-11-17 21:24:58 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (641ba1c5-05d1-466e-aa63-fa462444de71)
+2025-11-17 21:24:58 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (641ba1c5-05d1-466e-aa63-fa462444de71)
+2025-11-17 21:24:58 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@66a6d5f8
+2025-11-17 21:24:58 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:24:58 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Connection not added, stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:25:27 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:25:27 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-11-17 21:26:10 DEBUG com.zaxxer.hikari.HikariConfig - Class com.mysql.cj.jdbc.Driver found in Thread context class loader TomcatEmbeddedWebappClassLoader
+  context: ROOT
+  delegate: true
+----------> Parent Classloader:
+jdk.internal.loader.ClassLoaders$AppClassLoader@4e0e2f2a
+
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - HikariPool-1 - configuration:
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - allowPoolSuspension.............false
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - autoCommit......................true
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - catalog.........................none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - connectionInitSql...............none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - connectionTestQuery.............none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - connectionTimeout...............30000
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - credentials.....................com.zaxxer.hikari.util.Credentials@6fa2a006
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - dataSource......................none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - dataSourceClassName.............none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - dataSourceJNDI..................none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - dataSourceProperties............{password=<masked>}
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - driverClassName................."com.mysql.cj.jdbc.Driver"
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverride...............none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverrideClassName......none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - healthCheckProperties...........{}
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - healthCheckRegistry.............none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - idleTimeout.....................600000
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - initializationFailTimeout.......1
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - isolateInternalQueries..........false
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - jdbcUrl.........................jdbc:mysql://localhost:3306/edudb8?serverTimezone=UTC
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - keepaliveTime...................120000
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - leakDetectionThreshold..........0
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - maxLifetime.....................1800000
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - maximumPoolSize.................10
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - metricRegistry..................none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - metricsTrackerFactory...........none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - minimumIdle.....................10
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - password........................<masked>
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - poolName........................"HikariPool-1"
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - readOnly........................false
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - registerMbeans..................false
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - scheduledExecutor...............none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - schema..........................none
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - threadFactory...................internal
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - transactionIsolation............default
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - username........................"user8"
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.HikariConfig - validationTimeout...............5000
+2025-11-17 21:26:11 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-17 21:26:11 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (43164b9a-c38e-4662-80b3-b02ac2bedae9)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (43164b9a-c38e-4662-80b3-b02ac2bedae9)
+2025-11-17 21:26:12 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1786150f
+2025-11-17 21:26:12 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=1/10, idle=0/10, active=1, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (d1067004-e80b-4e7f-a449-27dbf70c9e12)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (d1067004-e80b-4e7f-a449-27dbf70c9e12)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@63002eb2
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=2/10, idle=2/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (c57f8286-9efe-44e7-b6c4-46e60f7f8b04)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (c57f8286-9efe-44e7-b6c4-46e60f7f8b04)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@32fd1fd
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=3/10, idle=3/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (2536c960-7cca-452b-a33f-1cd885c22f09)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (2536c960-7cca-452b-a33f-1cd885c22f09)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5b138b7a
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=4/10, idle=4/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (7fda91c6-5a59-4fa5-907d-7d3c1855d8d1)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (7fda91c6-5a59-4fa5-907d-7d3c1855d8d1)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@761ae7b
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=5/10, idle=5/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (a51fddd2-cad9-48df-a284-abb17b81075f)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (a51fddd2-cad9-48df-a284-abb17b81075f)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@ab3d732
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=6/10, idle=6/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (f242fb3e-4218-4fbc-a9cd-20a53b292dae)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (f242fb3e-4218-4fbc-a9cd-20a53b292dae)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1bcb23c3
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=7/10, idle=7/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (0cb3f09a-b178-4883-88da-fa7f4737697d)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (0cb3f09a-b178-4883-88da-fa7f4737697d)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@24afc780
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=8/10, idle=8/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (1c46ab94-aa19-498a-a7a7-6fecded0ab2d)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (1c46ab94-aa19-498a-a7a7-6fecded0ab2d)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6dcfa197
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=9/10, idle=9/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (c096748a-52f0-499e-9289-a8276f65988b)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (c096748a-52f0-499e-9289-a8276f65988b)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b6ca02a
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:26:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Connection not added, stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:26:42 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:26:42 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-11-17 21:27:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:27:12 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-11-17 21:27:42 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-11-17 21:27:42 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-11-17 21:27:50 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection com.mysql.cj.jdbc.ConnectionImpl@761ae7b is alive
+2025-11-17 21:27:52 DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection com.mysql.cj.jdbc.ConnectionImpl@1786150f is alive

@@ -1,0 +1,53 @@
+2025-11-17 21:24:53 INFO  [] [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-11-17 21:24:53 INFO  [] [] - Starting EduappApplication using Java 17.0.15 with PID 18308 (C:\Users\chris\IdeaProjects\eduapp\build\classes\java\main started by chris in C:\Users\chris\IdeaProjects\eduapp)
+2025-11-17 21:24:53 INFO  [] [] - The following 1 profile is active: "dev"
+2025-11-17 21:24:54 INFO  [] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-17 21:24:54 INFO  [] [] - Finished Spring Data repository scanning in 106 ms. Found 7 JPA repository interfaces.
+2025-11-17 21:24:55 INFO  [] [] - Tomcat initialized with port 8080 (http)
+2025-11-17 21:24:56 INFO  [] [] - Root WebApplicationContext: initialization completed in 2677 ms
+2025-11-17 21:24:56 INFO  [] [] - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-11-17 21:24:56 INFO  [] [] - HHH000026: Second-level cache disabled
+2025-11-17 21:24:56 INFO  [] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-17 21:24:57 INFO  [] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-17 21:24:59 INFO  [] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-17 21:24:59 INFO  [] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-17 21:24:59 INFO  [] [] - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-17 21:25:01 INFO  [] [] - Tomcat started on port 8080 (http) with context path '/'
+2025-11-17 21:25:01 INFO  [] [] - Started EduappApplication in 8.512 seconds (process running for 9.097)
+2025-11-17 21:26:07 INFO  [] [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-11-17 21:26:07 INFO  [] [] - Starting EduappApplication using Java 17.0.15 with PID 6088 (C:\Users\chris\IdeaProjects\eduapp\build\classes\java\main started by chris in C:\Users\chris\IdeaProjects\eduapp)
+2025-11-17 21:26:07 INFO  [] [] - The following 1 profile is active: "dev"
+2025-11-17 21:26:09 INFO  [] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-17 21:26:09 INFO  [] [] - Finished Spring Data repository scanning in 121 ms. Found 7 JPA repository interfaces.
+2025-11-17 21:26:10 INFO  [] [] - Tomcat initialized with port 8080 (http)
+2025-11-17 21:26:10 INFO  [] [] - Root WebApplicationContext: initialization completed in 3115 ms
+2025-11-17 21:26:11 INFO  [] [] - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-11-17 21:26:11 INFO  [] [] - HHH000026: Second-level cache disabled
+2025-11-17 21:26:11 INFO  [] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-17 21:26:12 INFO  [] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-17 21:26:13 INFO  [] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-17 21:26:13 INFO  [] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-17 21:26:14 INFO  [] [] - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-17 21:26:15 INFO  [] [] - Tomcat started on port 8080 (http) with context path '/'
+2025-11-17 21:26:15 INFO  [] [] - Started EduappApplication in 8.756 seconds (process running for 9.241)
+2025-11-17 21:26:21 INFO  [] [] - Initializing Servlet 'dispatcherServlet'
+2025-11-17 21:26:21 INFO  [] [] - Completed initialization in 2 ms
+2025-11-17 21:26:21 WARN  [] [] - User not authenticated, with message=Full authentication is required to access this resource
+2025-11-17 21:26:48 WARN  [] [] - User not authenticated, with message=Full authentication is required to access this resource
+2025-11-17 21:27:01 WARN  [] [] - User not authenticated, with message=Full authentication is required to access this resource
+2025-11-17 21:27:06 WARN  [] [] - User not authenticated, with message=Full authentication is required to access this resource
+2025-11-17 21:27:25 WARN  [] [] - User not authenticated, with message=Full authentication is required to access this resource
